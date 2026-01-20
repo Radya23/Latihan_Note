@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "973516890086",
+    "project_id": "notifflutter-c4367",
+    "storage_bucket": "notifflutter-c4367.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:973516890086:android:3c8dc5b73f746395d20027",
+        "android_client_info": {
+          "package_name": "com.example.latihan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwRBzEd3bh6g7zgPhThR-KqFALiuWl2QM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
